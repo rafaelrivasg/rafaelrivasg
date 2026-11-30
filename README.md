@@ -58,6 +58,12 @@ O projeto de mineração está em desenvolvimento. A documentação registra a a
   <a href="https://www.linkedin.com/in/rafaelrivas-link/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Entrar em contato pelo LinkedIn" />
   </a>
+  <a href="mailto:rafaelrivasgarciarrg@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail para rafaelrivasgarciarrg@gmail.com" />
+  </a>
+  <a href="https://www.instagram.com/rafael_rivasg/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram de Rafael Rivas: @rafael_rivasg" />
+  </a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
