@@ -3,7 +3,9 @@
 <h1 align="center">Olá! Eu sou o Rafael Rivas 👋</h1>
 
 <p align="center">
-  <strong>Desenvolvimento de software · Dados e Business Intelligence</strong>
+  <strong>Engenharia de Software · UCSAL · 6º semestre</strong>
+  <br />
+  Em busca de estágio em tecnologia
 </p>
 
 <br />
@@ -12,11 +14,11 @@
 
 ### Sobre mim
 
-Sou estudante de tecnologia e gosto de aprender colocando a mão no código. Nos meus projetos acadêmicos, trabalho com **Java, Python e PostgreSQL**, explorando tanto o desenvolvimento de sistemas quanto a análise de dados.
+Sou Rafael Rivas, estudante do **6º semestre de Engenharia de Software na UCSAL**. Nos meus projetos acadêmicos, utilizo **Java, Python e PostgreSQL**, com experiências em desenvolvimento de software e análise de dados.
 
-Tenho interesse em entender como os sistemas funcionam, melhorar a organização do código e transformar dados em informações úteis. Por aqui, compartilho meus projetos, contribuições em equipe e o que venho aprendendo.
+Estou em busca de uma **oportunidade de estágio em tecnologia**, aberto a diferentes áreas para aprender com a equipe e colocar meus conhecimentos em prática.
 
-Atualmente, estou aprofundando meus estudos em **refatoração, SQL, Data Warehouse e mineração de dados**.
+Atualmente, aprofundo meus estudos em **refatoração, testes, SQL e Business Intelligence**.
 
 <br clear="both" />
 
@@ -28,8 +30,10 @@ Atualmente, estou aprofundando meus estudos em **refatoração, SQL, Data Wareho
   <img src="https://skillicons.dev/icons?i=java,py,postgres,git,github,maven&amp;theme=dark" alt="Java, Python, PostgreSQL, Git, GitHub e Maven" />
 </p>
 
-**Desenvolvimento:** Java, interfaces, refatoração e testes.  
-**Dados e BI:** SQL, PostgreSQL, consultas OLAP, Apriori e Jupyter Notebook.
+- **Linguagens:** Java, Python e SQL.
+- **Banco de dados:** PostgreSQL.
+- **Ferramentas:** Git, GitHub, Maven e Jupyter Notebook.
+- **Áreas de estudo:** refatoração, testes de software, Data Warehouse, OLAP e mineração de dados.
 
 ---
 
