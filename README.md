@@ -14,11 +14,9 @@
 
 ### Sobre mim
 
-Sou Rafael Rivas, estudante do **6º semestre de Engenharia de Software na UCSAL**. Nos meus projetos acadêmicos, utilizo **Java, Python e PostgreSQL**, com experiências em desenvolvimento de software e análise de dados.
+Tenho interesse em desenvolvimento de software e análise de dados. Nos projetos acadêmicos, trabalho com **refatoração de sistemas, consultas analíticas e mineração de dados**.
 
-Estou em busca de uma **oportunidade de estágio em tecnologia**, aberto a diferentes áreas para aprender com a equipe e colocar meus conhecimentos em prática.
-
-Atualmente, aprofundo meus estudos em **refatoração, testes, SQL e Business Intelligence**.
+Gosto de aprender na prática e colaborar em equipe, com abertura para explorar diferentes áreas da tecnologia.
 
 <br clear="both" />
 
@@ -30,11 +28,7 @@ Atualmente, aprofundo meus estudos em **refatoração, testes, SQL e Business In
   <img src="https://skillicons.dev/icons?i=java,py,lua,html,css,js,postgres,git,github,maven&amp;theme=dark" alt="Java, Python, Lua, HTML, CSS, JavaScript, PostgreSQL, Git, GitHub e Maven" />
 </p>
 
-- **Linguagens:** Java, Python, Lua, JavaScript e SQL.
-- **Web:** HTML e CSS.
-- **Banco de dados:** PostgreSQL.
-- **Ferramentas:** Git, GitHub, Maven e Jupyter Notebook.
-- **Áreas de estudo:** refatoração, testes de software, Data Warehouse, OLAP e mineração de dados.
+Também estudo **SQL, testes de software e Business Intelligence**, com uso de **Jupyter Notebook** nas análises.
 
 ---
 
