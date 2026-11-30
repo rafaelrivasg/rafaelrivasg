@@ -33,25 +33,6 @@ Atualmente, estou aprofundando meus estudos em **refatoração, SQL, Data Wareho
 
 ---
 
-### Projetos em que contribuo
-
-| Projeto | Minha participação |
-| --- | --- |
-| [ArgoUML — refatoração em Java](https://github.com/mariaferpm-ucsal-edu/argouml-refactor) | Mapeamento de 393 métodos da Facade e extração da interface UseCasesFacade, com ajustes nos consumidores e testes. |
-| [Vendas farmacêuticas — Dados e BI](https://github.com/mariaferpm-ucsal-edu/project-bd2/tree/dev) | Criação de 10 consultas OLAP e implementação da preparação de compras e do fluxo de mineração com Apriori. |
-
-<details>
-  <summary>Ver minhas contribuições nos pull requests</summary>
-
-- **ArgoUML:** [Mapeamento da Facade](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/4) · [UseCasesFacade](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/5).
-- **Dados e BI:** [Consultas OLAP](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/3) · [Preparação e mineração](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/4).
-
-O projeto de mineração está em desenvolvimento. A documentação registra a análise final com dados do projeto como pendente da carga do Data Warehouse.
-
-</details>
-
----
-
 ### Fale comigo
 
 <p>
