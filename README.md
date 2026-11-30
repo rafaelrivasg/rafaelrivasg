@@ -27,10 +27,11 @@ Atualmente, aprofundo meus estudos em **refatoração, testes, SQL e Business In
 ### Minhas tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,postgres,git,github,maven&amp;theme=dark" alt="Java, Python, PostgreSQL, Git, GitHub e Maven" />
+  <img src="https://skillicons.dev/icons?i=java,py,lua,html,css,js,postgres,git,github,maven&amp;theme=dark" alt="Java, Python, Lua, HTML, CSS, JavaScript, PostgreSQL, Git, GitHub e Maven" />
 </p>
 
-- **Linguagens:** Java, Python e SQL.
+- **Linguagens:** Java, Python, Lua, JavaScript e SQL.
+- **Web:** HTML e CSS.
 - **Banco de dados:** PostgreSQL.
 - **Ferramentas:** Git, GitHub, Maven e Jupyter Notebook.
 - **Áreas de estudo:** refatoração, testes de software, Data Warehouse, OLAP e mineração de dados.
