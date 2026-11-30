@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" fill="none">
+  <title>Ondas em azul e ciano</title>
+  <defs><linearGradient id="wave" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
+  <path d="M0 35C220 100 390 0 600 40C820 90 1000 0 1200 25V90H0V35Z" fill="url(#wave)" opacity=".2"/>
+  <path d="M0 55C220 110 400 20 610 55C825 95 1010 25 1200 45V90H0V55Z" fill="url(#wave)" opacity=".55"/>
+  <path d="M0 72C230 115 420 50 620 72C840 100 1030 50 1200 65V90H0V72Z" fill="url(#wave)"/>
+</svg>

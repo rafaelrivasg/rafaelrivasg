@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="260" viewBox="0 0 380 260" fill="none">
+  <title>Desenvolvimento de software e análise de dados</title>
+  <defs>
+    <linearGradient id="accent" x1="55" y1="50" x2="325" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="screen" x1="55" y1="70" x2="285" y2="195" gradientUnits="userSpaceOnUse"><stop stop-color="#172B49"/><stop offset="1" stop-color="#101B2C"/></linearGradient>
+  </defs>
+  <circle cx="187" cy="125" r="106" fill="#38BDF8" opacity=".06"/>
+  <circle cx="187" cy="125" r="87" stroke="#38BDF8" stroke-opacity=".14" stroke-dasharray="4 8"/>
+  <ellipse cx="190" cy="237" rx="145" ry="9" fill="#38BDF8" opacity=".09"/>
+  <rect x="38" y="47" width="271" height="174" rx="14" fill="#0B1322" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="48" y="57" width="251" height="148" rx="7" fill="url(#screen)"/>
+  <path d="M48 83H299" stroke="#30435F"/>
+  <circle cx="61" cy="70" r="3" fill="#60A5FA"/>
+  <circle cx="72" cy="70" r="3" fill="#38BDF8"/>
+  <circle cx="83" cy="70" r="3" fill="#22D3EE"/>
+  <path d="M168 96V192" stroke="#30435F"/>
+  <path d="M85 112L72 124L85 136M126 112L139 124L126 136M113 108L99 140" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 157H126M70 168H142M70 179H109" stroke="#6886AF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M188 178H279" stroke="#6886AF" stroke-width="2"/>
+  <rect x="191" y="150" width="17" height="24" rx="3" fill="#2563EB"/>
+  <rect x="218" y="130" width="17" height="44" rx="3" fill="#38BDF8"/>
+  <rect x="245" y="105" width="17" height="69" rx="3" fill="#22D3EE"/>
+  <path d="M24 221H323L309 234H38L24 221Z" fill="#213955" stroke="#3B82F6" stroke-linejoin="round"/>
+  <path d="M139 221H207L202 226H144L139 221Z" fill="#3B82F6"/>
+  <rect x="281" y="138" width="73" height="76" rx="12" fill="#11263A"/>
+  <path d="M281 155V196C281 206 354 206 354 196V155" fill="#15354B" stroke="#22D3EE" stroke-width="2"/>
+  <ellipse cx="317.5" cy="155" rx="36.5" ry="11" fill="#16415A" stroke="#22D3EE" stroke-width="2"/>
+  <path d="M281 169C281 180 354 180 354 169M281 183C281 194 354 194 354 183" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="319" cy="53" r="19" fill="#12304B" stroke="#3B82F6"/>
+  <path d="M311 53L316 58L327 47" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 104H18M22 100V108M338 110H330M334 106V114" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+</svg>

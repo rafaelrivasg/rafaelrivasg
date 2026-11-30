@@ -1,58 +1,63 @@
-# Rafael Rivas
+<img src="./assets/header.svg" width="100%" alt="" />
 
-**Desenvolvimento de software · Dados e Business Intelligence**
+<h1 align="center">Olá! Eu sou o Rafael Rivas 👋</h1>
 
-Sou estudante de tecnologia e desenvolvo projetos acadêmicos com Java, Python e PostgreSQL. Tenho interesse em construir e melhorar sistemas e em transformar dados em análises úteis.
+<p align="center">
+  <strong>Desenvolvimento de software · Dados e Business Intelligence</strong>
+</p>
 
-Neste perfil, reúno projetos e contribuições nessas duas áreas.
+<br />
 
-[LinkedIn](https://www.linkedin.com/in/rafaelrivas-link/) · [GitHub](https://github.com/rafaelrivasg)
+<img src="./assets/development-data.svg" width="340" align="right" alt="Ilustração de um computador com código, gráfico e banco de dados" />
 
----
+### Sobre mim
 
-## Tecnologias utilizadas nos projetos
+Sou estudante de tecnologia e gosto de aprender colocando a mão no código. Nos meus projetos acadêmicos, trabalho com **Java, Python e PostgreSQL**, explorando tanto o desenvolvimento de sistemas quanto a análise de dados.
 
-| Desenvolvimento | Dados e BI | Ferramentas |
-| --- | --- | --- |
-| Java | Python e SQL | Git e GitHub |
-| Refatoração e interfaces | PostgreSQL | Maven |
-| Testes automatizados | Data Warehouse, OLAP e Apriori | Jupyter Notebook |
+Tenho interesse em entender como os sistemas funcionam, melhorar a organização do código e transformar dados em informações úteis. Por aqui, compartilho meus projetos, contribuições em equipe e o que venho aprendendo.
 
-## Projetos e contribuições
+Atualmente, estou aprofundando meus estudos em **refatoração, SQL, Data Warehouse e mineração de dados**.
 
-### Dados e BI — Sistema de vendas farmacêutico
-
-Projeto em equipe que reúne um sistema transacional, modelos de Data Warehouse e análise de compras.
-
-**Minha contribuição:**
-- Criação de 10 consultas OLAP para análise de vendas.
-- Preparação de dados de compras com Python e PostgreSQL.
-- Implementação do fluxo de mineração com Apriori, exportação dos resultados e notebook para análise.
-
-A documentação registra a análise final com os dados do projeto como pendente da carga do Data Warehouse.
-
-[Projeto e documentação](https://github.com/mariaferpm-ucsal-edu/project-bd2/tree/dev) · [Consultas OLAP — PR #3](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/3) · [Mineração — PR #4](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/4)
-
-### Desenvolvimento — Refatoração do ArgoUML
-
-Projeto em equipe voltado à análise e refatoração de um sistema legado em Java.
-
-**Minha contribuição:**
-- Classificação de 393 métodos da interface Facade em 11 subdomínios UML.
-- Extração de 16 métodos de casos de uso para a interface UseCasesFacade.
-- Ajustes nos consumidores da interface e nos testes relacionados à refatoração.
-
-[Repositório](https://github.com/mariaferpm-ucsal-edu/argouml-refactor) · [Mapeamento da Facade — PR #4](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/4) · [UseCasesFacade — PR #5](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/5)
+<br clear="both" />
 
 ---
 
-## O que estou aprofundando
+### Minhas tecnologias
 
-- Organização de código, refatoração e testes em Java.
-- Modelagem de dados e consultas analíticas com SQL.
-- Preparação e mineração de dados com Python.
-- Colaboração em equipe com Git e pull requests.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,py,postgres,git,github,maven&amp;theme=dark" alt="Java, Python, PostgreSQL, Git, GitHub e Maven" />
+</p>
 
-## Contato
+**Desenvolvimento:** Java, interfaces, refatoração e testes.  
+**Dados e BI:** SQL, PostgreSQL, consultas OLAP, Apriori e Jupyter Notebook.
 
-Você pode falar comigo pelo [LinkedIn](https://www.linkedin.com/in/rafaelrivas-link/).
+---
+
+### Projetos em que contribuo
+
+| Projeto | Minha participação |
+| --- | --- |
+| [ArgoUML — refatoração em Java](https://github.com/mariaferpm-ucsal-edu/argouml-refactor) | Mapeamento de 393 métodos da Facade e extração da interface UseCasesFacade, com ajustes nos consumidores e testes. |
+| [Vendas farmacêuticas — Dados e BI](https://github.com/mariaferpm-ucsal-edu/project-bd2/tree/dev) | Criação de 10 consultas OLAP e implementação da preparação de compras e do fluxo de mineração com Apriori. |
+
+<details>
+  <summary>Ver minhas contribuições nos pull requests</summary>
+
+- **ArgoUML:** [Mapeamento da Facade](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/4) · [UseCasesFacade](https://github.com/mariaferpm-ucsal-edu/argouml-refactor/pull/5).
+- **Dados e BI:** [Consultas OLAP](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/3) · [Preparação e mineração](https://github.com/mariaferpm-ucsal-edu/project-bd2/pull/4).
+
+O projeto de mineração está em desenvolvimento. A documentação registra a análise final com dados do projeto como pendente da carga do Data Warehouse.
+
+</details>
+
+---
+
+### Fale comigo
+
+<p>
+  <a href="https://www.linkedin.com/in/rafaelrivas-link/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Entrar em contato pelo LinkedIn" />
+  </a>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="" />
